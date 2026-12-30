@@ -46,6 +46,12 @@ The people and amounts in these pictures are made up.
 - **Android 8.1 or newer:** [download the app](https://monkey-d.vercel.app/download/MonkeyD.apk). Your phone may ask you to allow installing from your browser.
 - **Any other phone or computer:** open [monkey-d.vercel.app](https://monkey-d.vercel.app).
 
+## Project owner
+
+<a href="https://github.com/Doc-Dx"><img src="https://github.com/Doc-Dx.png?size=120" width="60" alt="Doc-Dx"></a>
+
+MONKEY/D is owned by **[@Doc-Dx](https://github.com/Doc-Dx)** (BOTS Infinity).
+
 ## Questions
 
 Write to [infinitylanka.lk@gmail.com](mailto:infinitylanka.lk@gmail.com).
